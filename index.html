@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+</head>
+<body>
+    <h1>Application Form</h1>
+    <fieldset>
+        <form>
+            <h2>Personal Details</h2>
+           <b>Full Name:</b> <input type="text" placeholder="Enter your full name" required><br><br>
+           <b>Contact Number:</b> <input type="tel" placeholder="Enter contact number" maxlength="10" pattern="[0-9]" required><br><br>
+           <b>Email Address:</b> <input type="email" placeholder="Enter email address" required><br><br>
+           <b>Date of Birth:</b> <input type="date" required><br><br>
+           <b>Gender:</b>
+              <input type="radio" name="x" id=""><label for="">Male</label>
+              <input type="radio" name="x" id=""><label for="">Female</label>
+              <input type="radio" name="x" id=""><label for="">Other</label> <br><br>
+           <b>Primary Language:</b>
+            <select>
+                <option value="">Select language</option>
+                <option value="english">English</option>
+                <option value="spanish">Spanish</option>
+                <option value="french">French</option>
+            </select><br><br>
+           <b>Current Address:</b> <input type="text" placeholder="Enter current address" required><br><br>
+
+           <h2>Education</h2>   
+           <b>Degree:</b> <input type="text" placeholder="Enter your degree" required><br><br>
+           <b>University:</b> <input type="text" placeholder="Enter university name" required><br><br>
+           <b>Graduation Year:</b> <input type="number" min="1900" max="2099" required><br><br>
+
+           <h2>Professional Skills</h2>
+           <b>Position Applied For:</b>
+           <select>
+            <option value="">Select position</option>
+            <option value="">Software Developer</option>
+            <option value="">UI Designer</option>
+            <option value="">Business Analyst</option>
+           </select><br><br>
+
+           <b>Skills:</b><br>
+           <input type="checkbox"><label for="">Programming</label>
+           <input type="checkbox"><label for="">Design</label>
+           <input type="checkbox"><label for="">Communication</label>
+           <input type="checkbox"><label for="">Project Management</label>
+           <br><br>
+
+           <b>Declaration:</b><br>
+           <input type="checkbox" id="" required>
+           <label for="">I declare that all information provided is true and accurate</label><br><br>
+
+           <input type="submit">
+           <input type="reset">
+        </form>
+    </fieldset>
+</body>
+</html>
